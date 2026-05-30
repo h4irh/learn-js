@@ -1,0 +1,102 @@
+body {
+    background-color: green;
+    text-align: center;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+h1 {
+    color: gold;
+    font-size: 60px;
+}
+
+p {
+    margin-top: 10px;
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+
+}
+h2 {
+    margin-top: 20px;
+    margin-bottom: -10px;
+    font-size: 25px;
+    font-weight: bold;
+    color: white;
+
+}
+h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+}
+
+button {
+    width: 150px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 5px;
+    margin-top: 30px;
+    color: white;
+    font-weight: bold;
+}
+input {
+    width: 100px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    border-radius: 5px;
+    -moz-appearance: textfield;
+    text-align: center;
+}
+span {
+    color: rgb(210, 210, 210);
+}
+
+#stand-btn {
+    background-color: red;
+}
+#double-btn {
+    background-color: blue;
+}
+#hit-btn {
+    background-color: greenyellow;
+}
+
+#replay-btn {
+    background-color: goldenrod;
+    visibility: hidden;
+}
+
+#amount-bet {
+    color: rgb(255, 234, 113);
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#play-btn {
+    margin: 5px;
+    color: black;
+    background-color: chartreuse;
+}
+
+#warning-no-bet {
+    color: rgb(255, 0, 0);
+    font-size: 20px;
+}
+
+#player-card-sum {
+    color: rgb(210, 210, 210);
+    font-size: 20px;
+    font-weight: bold;
+}
+#dealer-card-sum {
+    color: rgb(210, 210, 210);
+    font-size: 20px;
+    font-weight: bold;
+}
+#player-money {
+    color: rgb(255, 234, 113);
+    font-size: 20px;
+    font-weight: bold;
+}

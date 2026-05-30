@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>BlackJack</title>
+</head>
+<body>
+    <h1>BlackJack</h1>
+    <p id="announcer"></p>
+    <span id="amount-bet">0$</span>
+
+    <h2>Dealer Cards</h2>
+    <h3 id="dealer-card"></h3>
+
+    <br>
+    <span id="dealer-card-sum"></span>
+    <br>
+
+    <h2>Your Cards</h2>
+    <h3 id="player-card"></h3>
+
+    <br>
+    <span id="player-card-sum"></span>
+    <br>
+
+    <button id="stand-btn" onclick="standFunc()">STAND</button>
+    <button id="double-btn" onclick="doubleFunc()">DOUBLE</button>
+    <button id="hit-btn" onclick="hitFunc()">HIT</button>
+    <br>
+    <button id="replay-btn" onclick="replayGame()">REPLAY..?</button>
+
+    <br>
+    <span style="font-size: 20px;">Player money:</span>
+    <span id="player-money">100</span>
+    <span>$</span>
+
+    <p id="plc-yr-bt">Place your bet</p>
+    <p id="warning-no-bet"></p>
+    <input id="bet-amount"type="number">
+    <button id="play-btn" onclick="playGame()">Play Game</button>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>

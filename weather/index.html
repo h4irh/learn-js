@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Forecast</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="header">
+            <h2>Weather forecast</h2>
+            
+            <div class="location-display">
+                📍 <span id="current-city">Loading...</span>
+            </div>
+
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search City...">
+                <button id="searchBtn">🔍</button>
+            </div>
+        </header>
+
+        <div class="dashboard">
+            <div class="left-panel">
+                <div class="current-weather card main-card">
+                    <div class="top-info">
+                        <span id="time">--:--</span>
+                    </div>
+                    <div class="bottom-info">
+                        <h1 id="temp">--°</h1>
+                        <div class="condition-box">
+                            <h3 id="condition">Loading...</h3>
+                            <p id="feels-like">Feels like --°</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="details-grid">
+                    <div class="detail-card card">
+                        <span>Wind</span>
+                        <h4 id="wind">-- m/s</h4>
+                    </div>
+                    <div class="detail-card card">
+                        <span>Humidity</span>
+                        <h4 id="humidity">--%</h4>
+                    </div>
+                    <div class="detail-card card">
+                        <span>Visibility</span>
+                        <h4 id="visibility">-- km</h4>
+                    </div>
+                    <div class="detail-card card">
+                        <span>Pressure</span>
+                        <h4 id="pressure">-- hPa</h4>
+                    </div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="forecast-section card">
+                    <h3>Hourly Forecast</h3>
+                    <div class="hourly-list" id="hourly-forecast">
+                        </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

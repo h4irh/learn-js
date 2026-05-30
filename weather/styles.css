@@ -1,0 +1,187 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background: url('https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?auto=format&fit=crop&w=1920&q=80') no-repeat center center fixed;
+    background-size: cover;
+    color: #fff;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 1100px;
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 24px;
+    padding: 35px;
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.3);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 15px;
+}
+
+.location-display {
+    font-size: 18px;
+    font-weight: 500;
+    background: rgba(255, 255, 255, 0.15);
+    padding: 6px 16px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+}
+
+.search-bar {
+    display: flex;
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 25px;
+    padding: 4px 15px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 8px;
+    font-size: 16px;
+    color: #222;
+    width: 180px;
+}
+
+.search-bar button {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.dashboard {
+    display: flex;
+    gap: 25px;
+}
+
+.left-panel {
+    flex: 1.2;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.right-panel {
+    flex: 1;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+    padding: 25px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.main-card {
+    height: 280px;
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0.1), rgba(0, 0, 0, 0.4));
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.main-card #temp {
+    font-size: 75px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.bottom-info {
+    display: flex;
+    align-items: flex-end;
+    gap: 25px;
+}
+
+.condition-box h3 {
+    font-size: 22px;
+    margin-bottom: 4px;
+}
+
+.condition-box p {
+    opacity: 0.8;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.detail-card {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.detail-card span {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    opacity: 0.7;
+}
+
+.detail-card h4 {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.forecast-section {
+    height: 100%;
+}
+
+.hourly-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.forecast-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 5px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.forecast-item:last-child {
+    border-bottom: none;
+}
+
+@media (max-width: 850px) {
+    .header {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+    .dashboard {
+        flex-direction: column;
+    }
+    .search-bar {
+        justify-content: space-between;
+    }
+    .search-bar input {
+        width: 100%;
+    }
+}
